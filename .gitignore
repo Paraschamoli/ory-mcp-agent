@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+data/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FastAPI
+instance/
+.webassets-cache
+
+# SQLite
+*.db
+*.sqlite3
+
+# PyCharm
+.idea/
